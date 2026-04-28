@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "sme-content": {
+      "type": "http",
+      "url": "https://cms.savemyexams.co.uk/api/mcp/v1",
+      "headers": {
+        "Authorization": "Basic YXBwX0RWV3lneE1uMlB3djlOR1Y6Zy1SbkJpV05udUQ5SlAzS0ZrSDJiVFJDUlNTX0xtQVRxVDlFZjQ1S0g5VQ=="
+      }
+    }
+  }
+}
