@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "amplitude": {
+      "type": "http",
+      "url": "https://mcp.amplitude.com/mcp"
+    },
+    "tableau": {
+      "command": "npx",
+      "args": ["-y", "@tableau/mcp-server@latest"],
+      "env": {
+        "SERVER": "${TABLEAU_SERVER_URL}",
+        "SITE_NAME": "${TABLEAU_SITE_NAME}",
+        "PAT_NAME": "${TABLEAU_PAT_NAME}",
+        "PAT_VALUE": "${TABLEAU_PAT_VALUE}"
+      }
+    }
+  }
+}
